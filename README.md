@@ -40,7 +40,7 @@ Pop the white **9** clouds, avoid the storm clouds and grab the rare gold clouds
 **Rules engine**: new tested rules for `comboCharge`, `hypeFor` (ACE/CLUTCH/buzzer callouts), the one-shot `clutch` and `end` events, `grade`, `rankOf`, `dayKey` and a deterministic `botAct` demo bot.
 
 ## Run
-Serve the folder with any static server and open `index.html`, for example `python3 -m http.server`. Or open it from WebStorm with Open in Browser. ES modules don't load from `file://`. For a booth, use Chrome kiosk mode: `chrome --kiosk --autoplay-policy=no-user-gesture-required http://localhost:8000/`.
+Serve the folder with any static server and open `index.html`, for example `python3 -m http.server`. Or open it in IntelliJ IDEA (or WebStorm) with Open in Browser. ES modules don't load from `file://`. For a booth, use Chrome kiosk mode: `chrome --kiosk --autoplay-policy=no-user-gesture-required http://localhost:8000/`.
 
 ## Controls
 | Input | Action |
@@ -80,7 +80,7 @@ The `screens/` images were captured at 1920x1080 with headless Chrome:
 `01-title` (`?shot=1&sample=1`), `02-attract-demo` (`?attract=9000&shot=1&sample=1`), `03-mid-game` (`?sim=27150&shot=1`), `04-clutch-transition` (`?sim=50900&shot=1`), `05-clutch-time` (`?sim=54300&shot=1`), `06-results` (`?sim=63500&shot=1&sample=1`), `07-countdown` (`?skip=1`), `08-day-stage` (`?sim=27150&stage=light&shot=1`).
 
 ## Credits and disclosure
-Unofficial fan entry, not affiliated with or endorsed by Cloud9, JetBrains or Riot Games. No logos or brand art are used, and all art is drawn in code. Built with AI assistance (Anthropic's Claude) and JetBrains WebStorm.
+Unofficial fan entry, not affiliated with or endorsed by Cloud9, JetBrains or Riot Games. No logos or brand art are used, and all art is drawn in code. Built with AI assistance (Anthropic's Claude) and JetBrains IntelliJ IDEA 2026.3 (project files in `.idea/`; checked with its code inspector).
 
 ## License
 MIT, see `LICENSE`.

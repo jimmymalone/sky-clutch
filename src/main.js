@@ -787,7 +787,7 @@ if (VIDEO) {
       offline = false;
       const buf = await oc.startRendering(); const data = buf.getChannelData(0);
       const bytes = new Uint8Array(data.buffer, data.byteOffset, data.byteLength), chunks = [];
-      for (let i = 0; i < bytes.length; i += 3 * 1 << 20) { let bin = ''; const part = bytes.subarray(i, i + 3 * (1 << 20)); for (let j = 0; j < part.length; j += 8192) bin += String.fromCharCode.apply(null, part.subarray(j, j + 8192)); chunks.push(btoa(bin)); }
+      for (let i = 0; i < bytes.length; i += 3 * (1 << 20)) { let bin = ''; const part = bytes.subarray(i, i + 3 * (1 << 20)); for (let j = 0; j < part.length; j += 8192) bin += String.fromCharCode.apply(null, part.subarray(j, j + 8192)); chunks.push(btoa(bin)); }
       window.__audioChunks = chunks; return { chunks: chunks.length, samples: data.length, sr };
     },
   };
